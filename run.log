@@ -1,0 +1,12 @@
+2026-04-03T13:11:10 | INFO     | ========== JOB START ==========
+2026-04-03T13:11:10 | INFO     | Input: data.csv | Config: config.yaml | Output: metrics.json | Log: run.log
+2026-04-03T13:11:10 | ERROR    | Pipeline failed: Config missing required keys: ['seed']
+Traceback (most recent call last):
+  File "C:\Users\rohit\OneDrive\Desktop\MLOps-Task\run.py", line 152, in main
+    cfg = load_config(args.config, logger)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\OneDrive\Desktop\MLOps-Task\run.py", line 65, in load_config
+    raise ValueError(f"Config missing required keys: {sorted(missing)}")
+ValueError: Config missing required keys: ['seed']
+2026-04-03T13:11:10 | INFO     | Metrics written to metrics.json
+2026-04-03T13:11:10 | INFO     | ========== JOB END | status=error ==========
